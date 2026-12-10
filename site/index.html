@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOTE88 — Notes and tasks, one calm app</title>
+<meta name="author" content="MC88">
+<meta name="copyright" content="© 2026 MC88. All rights reserved.">
+<meta name="description" content="NOTE88 is a private Android app that combines notes and to-do lists, with PDF export, home screen widgets, and automatic Arabic, French and English.">
+<meta name="theme-color" content="#2B1B0E">
+<meta property="og:title" content="NOTE88">
+<meta property="og:description" content="Notes and tasks, one calm app. PDF export, widgets, Arabic, French, English.">
+<meta property="og:image" content="assets/og.png">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=UnifrakturMaguntia&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="nav-brand" href="#top"><img src="assets/favicon.svg" alt="" width="34" height="34"><span>NOTE88</span></a>
+  <nav class="nav-links">
+    <a href="#features" data-i18n="nav_features"></a>
+    <a href="#views" data-i18n="nav_views"></a>
+    <a href="#themes" data-i18n="nav_themes"></a>
+    <a href="#install" data-i18n="nav_install"></a>
+    <a href="app/" data-i18n="nav_web"></a>
+    <a href="#faq" data-i18n="nav_faq"></a>
+  </nav>
+  <div class="lang" id="lang">
+    <button type="button" data-lang="ar">ع</button>
+    <button type="button" data-lang="fr">FR</button>
+    <button type="button" data-lang="en">EN</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <span class="pill" id="versionPill" data-i18n="pill"></span>
+      <h1 class="brand-title">NOTE88</h1>
+      <p class="tagline" data-i18n="tagline"></p>
+      <p class="lead" data-i18n="lead"></p>
+      <div class="cta">
+        <a class="btn primary" id="dlBtn" href="https://github.com/MC-MC88/NOTE88/releases/latest/download/NOTE88.apk" data-i18n="download"></a>
+        <a class="btn ghost" href="app/" data-i18n="open_web"></a>
+        <a class="btn ghost" href="https://github.com/MC-MC88/NOTE88" data-i18n="github"></a>
+      </div>
+      <p class="small" data-i18n="android_req"></p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="phone phone-a">
+        <div class="screen paper">
+          <div class="mock-bar"><b>NOTE88</b><i></i></div>
+          <div class="mock-title">Trip ideas</div>
+          <div class="mock-line w90"></div><div class="mock-line w100"></div><div class="mock-line w70"></div><div class="mock-line w85"></div>
+          <div class="mock-seal"></div>
+          <div class="mock-tabs"><span class="on">Notes</span><span>Tasks</span></div>
+        </div>
+      </div>
+      <div class="phone phone-b">
+        <div class="screen night">
+          <div class="mock-bar light"><b>NOTE88</b><i></i></div>
+          <div class="wcard">
+            <div class="wh">Tasks <em>2 left</em></div>
+            <div class="wr"><s class="o"></s><span></span></div>
+            <div class="wr"><s class="o"></s><span class="s"></span></div>
+            <div class="wr done"><s></s><span class="s"></span></div>
+          </div>
+          <div class="mock-tabs dark"><span>Notes</span><span class="on">Tasks</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <h2 data-i18n="h_features"></h2>
+    <div class="grid">
+      <article class="card"><div class="ic">🌐</div><h3 data-i18n="f1_t"></h3><p data-i18n="f1_p"></p></article>
+      <article class="card"><div class="ic">📄</div><h3 data-i18n="f2_t"></h3><p data-i18n="f2_p"></p></article>
+      <article class="card"><div class="ic">🧩</div><h3 data-i18n="f3_t"></h3><p data-i18n="f3_p"></p></article>
+      <article class="card"><div class="ic">✒️</div><h3 data-i18n="f4_t"></h3><p data-i18n="f4_p"></p></article>
+      <article class="card"><div class="ic">✅</div><h3 data-i18n="f5_t"></h3><p data-i18n="f5_p"></p></article>
+      <article class="card"><div class="ic">🔒</div><h3 data-i18n="f6_t"></h3><p data-i18n="f6_p"></p></article>
+    </div>
+  </section>
+
+  <section class="section alt" id="themes">
+    <h2 data-i18n="h_themes"></h2>
+    <p class="sub" data-i18n="themes_p"></p>
+    <img class="wide" src="assets/themes.svg" alt="Eight themes" loading="lazy">
+  </section>
+
+  <section class="section" id="views">
+    <h2 data-i18n="h_views"></h2>
+    <p class="sub" data-i18n="views_p"></p>
+    <img class="wide" src="assets/views.svg" alt="List, sticky note and widget views" loading="lazy">
+  </section>
+
+  <section class="section alt" id="widgets">
+    <h2 data-i18n="h_widgets"></h2>
+    <p class="sub" data-i18n="widgets_p"></p>
+    <img class="wide" src="assets/widgets.svg" alt="Tasks widget and note widget" loading="lazy">
+  </section>
+
+  <section class="section" id="install">
+    <h2 data-i18n="h_install"></h2>
+    <ol class="steps">
+      <li><b data-i18n="s1_t"></b><span data-i18n="s1_p"></span></li>
+      <li><b data-i18n="s2_t"></b><span data-i18n="s2_p"></span></li>
+      <li><b data-i18n="s3_t"></b><span data-i18n="s3_p"></span></li>
+    </ol>
+    <div class="cta center">
+      <a class="btn primary" href="https://github.com/MC-MC88/NOTE88/releases/latest/download/NOTE88.apk" data-i18n="download"></a>
+      <a class="btn ghost" href="https://github.com/MC-MC88/NOTE88/releases" data-i18n="all_releases"></a>
+    </div>
+  </section>
+
+  <section class="section alt" id="web">
+    <h2 data-i18n="h_web"></h2>
+    <p class="sub" data-i18n="web_p"></p>
+    <ol class="steps">
+      <li><b data-i18n="w1_t"></b><span data-i18n="w1_p"></span></li>
+      <li><b data-i18n="w2_t"></b><span data-i18n="w2_p"></span></li>
+      <li><b data-i18n="w3_t"></b><span data-i18n="w3_p"></span></li>
+    </ol>
+    <div class="cta center">
+      <a class="btn primary" href="app/" data-i18n="open_web"></a>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <h2 data-i18n="h_faq"></h2>
+    <details><summary data-i18n="q1"></summary><p data-i18n="a1"></p></details>
+    <details><summary data-i18n="q2"></summary><p data-i18n="a2"></p></details>
+    <details><summary data-i18n="q3"></summary><p data-i18n="a3"></p></details>
+    <details><summary data-i18n="q4"></summary><p data-i18n="a4"></p></details>
+  </section>
+</main>
+
+<footer class="footer">
+  <img src="assets/divider.svg" alt="" width="400" height="12">
+  <p class="copyright" data-i18n="copyright"></p>
+  <p>NOTE88 · MC88 · <a href="mailto:mohamed005cheikh@gmail.com">mohamed005cheikh@gmail.com</a></p>
+  <p><a href="https://github.com/MC-MC88/NOTE88">GitHub</a> · <a href="https://github.com/MC-MC88/NOTE88/blob/main/docs/PRIVACY.md" data-i18n="privacy"></a> · <a href="https://github.com/MC-MC88/NOTE88/blob/main/docs/USER_GUIDE.md" data-i18n="guide"></a></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
