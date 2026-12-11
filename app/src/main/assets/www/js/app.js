@@ -1002,6 +1002,14 @@
       installPrompt = null;
       $('#installBtn').hidden = true;
     });
+    const isAndroid = /android/i.test(navigator.userAgent);
+    let dismissed = false;
+    try { dismissed = localStorage.getItem('note88_banner') === '1'; } catch (e) { dismissed = false; }
+    $('#androidBanner').hidden = !(isAndroid && !standalone && !dismissed);
+    $('#bannerClose').addEventListener('click', () => {
+      $('#androidBanner').hidden = true;
+      try { localStorage.setItem('note88_banner', '1'); } catch (e) { return; }
+    });
     $('#backupExport').addEventListener('click', exportBackup);
     $('#backupImport').addEventListener('click', () => $('#backupInput').click());
     $('#backupInput').addEventListener('change', e => {

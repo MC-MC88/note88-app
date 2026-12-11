@@ -15,6 +15,10 @@ After the first visit the app works offline.
 
 Notes, tasks and settings live in the browser's local storage on that device. Use **Save a backup** and **Restore a backup** in the menu to move data between browsers or keep a copy. Clearing site data erases the app's data.
 
+## Android section
+
+The web app contains an **Android app** section in its menu, with a download button for the latest APK and a link to the about page. On Android browsers a dismissible banner suggests the native app. Neither appears inside the Android app itself.
+
 ## Differences from Android
 
 | Feature | Android | Web app |

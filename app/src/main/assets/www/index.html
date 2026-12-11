@@ -209,6 +209,15 @@
     <input type="file" id="backupInput" accept=".json,application/json" hidden>
   </div>
 
+  <div id="androidSection" class="pwa-only">
+    <div class="d-section" data-i18n="sec_android"></div>
+    <p class="hint" data-i18n="android_p"></p>
+    <div class="btn-row">
+      <a class="btn primary" href="https://github.com/MC-MC88/note88-app/releases/latest/download/NOTE88.apk" data-i18n="android_download"></a>
+      <a class="btn" href="../" data-i18n="android_about"></a>
+    </div>
+  </div>
+
   <div class="d-section" data-i18n="sec_data"></div>
   <div class="btn-row">
     <button class="btn" id="importBtn" type="button" data-i18n="import_txt"></button>
@@ -240,6 +249,12 @@
       <button class="btn primary danger-fill" id="modalOk" type="button"></button>
     </div>
   </div>
+</div>
+
+<div class="android-banner" id="androidBanner" hidden>
+  <span data-i18n="banner_text"></span>
+  <a class="banner-get" href="https://github.com/MC-MC88/note88-app/releases/latest/download/NOTE88.apk" data-i18n="android_download"></a>
+  <button class="banner-x" id="bannerClose" type="button" aria-label="Close">×</button>
 </div>
 
 <div class="toast" id="toast" role="status"></div>

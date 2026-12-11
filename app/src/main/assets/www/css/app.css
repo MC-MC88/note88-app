@@ -414,6 +414,7 @@ input[type="range"]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;hei
 .btn.danger{color:#a32a1a}
 .btn.danger-fill{background:#a32a1a;border-color:#a32a1a;color:#fff}
 .btn-row{display:flex;gap:8px}
+a.btn{text-decoration:none}
 .widget-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .copy-line{display:block;margin-top:2px}
 .btn-row .btn{flex:1}
@@ -493,3 +494,15 @@ body.is-web .native-only{display:none}
   .print-sheet li.done{text-decoration:line-through;color:#666}
   .print-sheet .pfoot{margin-top:28px;border-top:1px solid #bbb;padding-top:8px;font-size:11px;color:#666;display:flex;justify-content:space-between}
 }
+
+.android-banner{
+  position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:46;display:none;align-items:center;gap:10px;
+  padding:10px 12px;border-radius:14px;background:var(--drawer-bg);border:1px solid var(--drawer-border);color:var(--ink);font-family:var(--ui-font);font-size:13px;
+  box-shadow:0 10px 30px rgba(20,10,0,.3);
+}
+body.is-web .android-banner{display:flex}
+.android-banner[hidden]{display:none!important}
+.android-banner span{flex:1;min-width:0;line-height:1.4}
+.banner-get{background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:700;padding:8px 12px;border-radius:10px;white-space:nowrap}
+.banner-x{border:0;background:transparent;color:var(--ink-soft);font-size:22px;line-height:1;cursor:pointer;padding:0 4px}
+body.typing .android-banner,body.vkbd-open .android-banner{display:none}
