@@ -2,15 +2,19 @@
 
 NOTE88 has its own signing key, separate from every other project. Android only installs an update when it is signed with the same key as the installed version, so keep the key safe.
 
-## The three secrets
+## How the key is stored
+
+The repository contains `signing/NOTE88.p12.enc`, the keystore encrypted with AES-256. The release workflow decrypts it with the `KEY_PASSWORD` secret, so that one short secret is all you need. The password protects the key, so keep it private.
+
+## The secrets
 
 Add these in **Settings, Secrets and variables, Actions, New repository secret**:
 
 | Secret | Value |
 | --- | --- |
-| `KEYSTORE_BASE64` | The content of `KEYSTORE_BASE64.txt` |
-| `KEY_PASSWORD` | The password from `KEYSTORE_PASSWORD.txt` |
-| `KEY_ALIAS` | `note88` |
+| `KEY_PASSWORD` | The password from `KEYSTORE_PASSWORD.txt` (required) |
+| `KEY_ALIAS` | `note88` (optional, this is the default) |
+| `KEYSTORE_BASE64` | Optional, only used when `signing/NOTE88.p12.enc` is missing |
 
 The same password protects the keystore and the key.
 
