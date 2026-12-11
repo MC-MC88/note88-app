@@ -1,16 +1,16 @@
 <p align="center"><img src="assets/banner.svg" alt="NOTE88" width="100%"></p>
 
 <p align="center">
-  <a href="https://github.com/MC-MC88/NOTE88/releases/latest"><img alt="release" src="https://img.shields.io/github/v/release/MC-MC88/NOTE88?style=for-the-badge&color=8A5A24"></a>
-  <a href="https://github.com/MC-MC88/NOTE88/actions/workflows/build.yml"><img alt="build" src="https://img.shields.io/github/actions/workflow/status/MC-MC88/NOTE88/build.yml?style=for-the-badge&color=2B1B0E"></a>
+  <a href="https://github.com/MC-MC88/note88-app/releases/latest"><img alt="release" src="https://img.shields.io/github/v/release/MC-MC88/note88-app?style=for-the-badge&color=8A5A24"></a>
+  <a href="https://github.com/MC-MC88/note88-app/actions/workflows/build.yml"><img alt="build" src="https://img.shields.io/github/actions/workflow/status/MC-MC88/note88-app/build.yml?style=for-the-badge&color=2B1B0E"></a>
   <img alt="android" src="https://img.shields.io/badge/Android-8.0%2B-B5251A?style=for-the-badge">
   <img alt="pwa" src="https://img.shields.io/badge/PWA-iOS%20%C2%B7%20Mac%20%C2%B7%20Windows%20%C2%B7%20Linux-6366F1?style=for-the-badge">
 </p>
 
 <p align="center">
   <b>Notes and tasks, one calm app.</b><br>
-  <a href="https://mc-mc88.github.io/NOTE88/">Download site</a> ·
-  <a href="https://mc-mc88.github.io/NOTE88/app/">Web app (PWA)</a> ·
+  <a href="https://mc-mc88.github.io/note88-app/">Download site</a> ·
+  <a href="https://mc-mc88.github.io/note88-app/app/">Web app (PWA)</a> ·
   <a href="README.fr.md">Français</a> · <a href="README.ar.md">العربية</a>
 </p>
 
@@ -43,8 +43,8 @@ Everything stays on your device. No account, no ads, no tracking.
 
 | Device | How |
 | --- | --- |
-| Android 8.0+ | Download `NOTE88.apk` from the [latest release](https://github.com/MC-MC88/NOTE88/releases/latest) |
-| iPhone, iPad, Mac, Windows, Linux | Open the [web app](https://mc-mc88.github.io/NOTE88/app/) and install it from the browser |
+| Android 8.0+ | Download `NOTE88.apk` from the [latest release](https://github.com/MC-MC88/note88-app/releases/latest) |
+| iPhone, iPad, Mac, Windows, Linux | Open the [web app](https://mc-mc88.github.io/note88-app/app/) and install it from the browser |
 
 ## Documentation
 

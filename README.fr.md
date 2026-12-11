@@ -16,7 +16,7 @@ NOTE88 est une application Android, et une application web pour tous les autres 
 
 ## Obtenir NOTE88
 
-- Android 8.0+ : téléchargez `NOTE88.apk` depuis la [dernière version](https://github.com/MC-MC88/NOTE88/releases/latest).
-- Autres appareils : ouvrez l'[application web](https://mc-mc88.github.io/NOTE88/app/) et installez-la depuis le navigateur.
+- Android 8.0+ : téléchargez `NOTE88.apk` depuis la [dernière version](https://github.com/MC-MC88/note88-app/releases/latest).
+- Autres appareils : ouvrez l'[application web](https://mc-mc88.github.io/note88-app/app/) et installez-la depuis le navigateur.
 
 © 2026 MC88. Tous droits réservés.

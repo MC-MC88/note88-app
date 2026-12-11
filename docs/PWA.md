@@ -2,7 +2,7 @@
 
 The web app is for devices that cannot run the Android app: iPhone, iPad, Mac, Windows and Linux.
 
-URL: https://mc-mc88.github.io/NOTE88/app/
+URL: https://mc-mc88.github.io/note88-app/app/
 
 ## Install
 

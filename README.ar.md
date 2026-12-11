@@ -18,8 +18,8 @@ NOTE88 تطبيق أندرويد، وتطبيق ويب لكل الأجهزة ا�
 
 ## الحصول على NOTE88
 
-- أندرويد 8.0 فأعلى: حمّل `NOTE88.apk` من [آخر إصدار](https://github.com/MC-MC88/NOTE88/releases/latest).
-- بقية الأجهزة: افتح [تطبيق الويب](https://mc-mc88.github.io/NOTE88/app/) وثبّته من المتصفح.
+- أندرويد 8.0 فأعلى: حمّل `NOTE88.apk` من [آخر إصدار](https://github.com/MC-MC88/note88-app/releases/latest).
+- بقية الأجهزة: افتح [تطبيق الويب](https://mc-mc88.github.io/note88-app/app/) وثبّته من المتصفح.
 
 © 2026 MC88. جميع الحقوق محفوظة.
 
