@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+- The three Tasks widgets scroll, so every task is reachable instead of the first six
+- Built-in keyboard with Arabic, English with French accents and numbers, plus Enter, Shift and layout keys
+- The Arabic layout now follows the standard key order
+- Font downloads retry and stop the build if no font can be fetched
+- Redesigned README in English, French and Arabic with animated artwork, badges and a place for the ad
+- Links updated for the repository name NOTE88
+- Clear Commit History workflow
+
 ## 1.0.0
 
 First release of NOTE88.

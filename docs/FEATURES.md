@@ -27,3 +27,7 @@
 - Per-app language on Android 13 and later
 - Themed monochrome launcher icon
 - No account and no tracking
+
+## Built-in keyboard
+
+An optional keyboard with three layouts: Arabic, English with French accents, and numbers with Arabic-Indic digits. It includes Enter, Shift, a layout key and a key to hide it. Turn it on from the menu.

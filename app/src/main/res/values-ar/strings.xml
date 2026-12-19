@@ -6,7 +6,6 @@
             <string name="widget_tasks_title">المهام</string>
     <string name="widget_tasks_left">المتبقي: %1$d</string>
     <string name="widget_tasks_empty">لا شيء متبقٍّ. اضغط + لإضافة مهمة.</string>
-    <string name="widget_tasks_more">+%1$d أخرى</string>
             <string name="widget_note_empty">لا توجد ملاحظات. اضغط لكتابة واحدة.</string>
     <string name="widget_note_untitled">بدون عنوان</string>
     <string name="widget_list_label">NOTE88 · المهام (قائمة)</string>

@@ -6,7 +6,6 @@
             <string name="widget_tasks_title">Tasks</string>
     <string name="widget_tasks_left">%1$d left</string>
     <string name="widget_tasks_empty">All clear. Tap + to add a task.</string>
-    <string name="widget_tasks_more">+%1$d more</string>
             <string name="widget_note_empty">No notes yet. Tap to write one.</string>
     <string name="widget_note_untitled">Untitled</string>
     <string name="widget_list_label">NOTE88 · Tasks (List)</string>

@@ -1,5 +1,6 @@
 import re
 import sys
+import time
 import urllib.request
 from pathlib import Path
 
@@ -19,10 +20,17 @@ FAMILIES = [
 ]
 
 
-def fetch(url):
-    request = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(request, timeout=60) as response:
-        return response.read()
+def fetch(url, attempts=4):
+    last = None
+    for attempt in range(attempts):
+        try:
+            request = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(request, timeout=60) as response:
+                return response.read()
+        except Exception as error:
+            last = error
+            time.sleep(2 * (attempt + 1))
+    raise last
 
 
 def main():
@@ -53,7 +61,12 @@ def main():
             except Exception as error:
                 print("skip " + out.name + ": " + str(error))
                 failures += 1
+    present = [f for f in TARGET.glob("*.ttf") if f.stat().st_size > 1000]
+    print("fonts present: " + str(len(present)))
     print("done with " + str(failures) + " failure(s)")
+    if not present:
+        print("no fonts could be downloaded; check the network or commit the fonts into app/src/main/assets/fonts")
+        return 1
     return 0
 
 

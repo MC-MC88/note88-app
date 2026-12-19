@@ -50,6 +50,22 @@
     ['أ', 'إ', 'آ', 'َ', 'ُ', 'ِ', 'ّ', 'ْ', 'ً', 'ٌ', 'ٍ', '.']
   ];
 
+  const KB_EN = [
+    ['q', 'w', 'e', 'r', 't', 'y', 'u', 'i', 'o', 'p'],
+    ['a', 's', 'd', 'f', 'g', 'h', 'j', 'k', 'l'],
+    ['z', 'x', 'c', 'v', 'b', 'n', 'm'],
+    ['é', 'è', 'ê', 'à', 'â', 'ç', 'ù', 'û', 'î', 'ô', 'œ']
+  ];
+  const KB_NUM = [
+    ['1', '2', '3', '4', '5', '6', '7', '8', '9', '0'],
+    ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'],
+    ['-', '/', ':', ';', '(', ')', '$', '&', '@', '"'],
+    ['.', ',', '؟', '!', '?', '،', '؛', '_', '#', '%']
+  ];
+  let kbMode = 'ar';
+  let kbLetters = 'ar';
+  let kbShift = false;
+
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
   const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
@@ -673,27 +689,39 @@
     document.body.classList.remove('drawer-open');
   }
 
+  function makeKey(label, opt) {
+    const k = document.createElement('button');
+    k.type = 'button';
+    k.className = 'vkbd-key' + (opt.cls ? ' ' + opt.cls : '');
+    k.textContent = label;
+    if (opt.ch !== undefined) k.dataset.ch = opt.ch;
+    if (opt.act) k.dataset.act = opt.act;
+    return k;
+  }
+
   function buildKeyboard() {
     const box = $('#vkbdInner');
     box.innerHTML = '';
-    KB_ROWS.forEach((row, ri) => {
+    const rows = kbMode === 'en' ? KB_EN : kbMode === 'num' ? KB_NUM : KB_ROWS;
+    rows.forEach((row, ri) => {
       const r = document.createElement('div');
       r.className = 'vkbd-row';
+      if (kbMode === 'en' && ri === 2) r.appendChild(makeKey('⇧', { act: 'shift', cls: 'ctl' + (kbShift ? ' on' : '') }));
       row.forEach(ch => {
-        const k = document.createElement('button');
-        k.type = 'button';
-        k.className = 'vkbd-key' + (ri === 3 ? ' small' : '');
-        k.textContent = ch;
-        k.dataset.ch = ch;
-        r.appendChild(k);
+        const out = kbMode === 'en' && kbShift ? ch.toUpperCase() : ch;
+        const cls = (kbMode !== 'num' && ri === 3 ? 'small ' : '') + (kbMode === 'en' ? 'lat' : '');
+        r.appendChild(makeKey(out, { ch: out, cls: cls.trim() }));
       });
       box.appendChild(r);
     });
     const last = document.createElement('div');
     last.className = 'vkbd-row';
-    last.innerHTML = '<button type="button" class="vkbd-key done" data-act="hide"></button><button type="button" class="vkbd-key space" data-ch=" "></button><button type="button" class="vkbd-key back" data-act="back">⌫</button>';
-    last.querySelector('.done').textContent = T('kb_done');
-    last.querySelector('.space').textContent = T('kb_space');
+    last.appendChild(makeKey(kbMode === 'num' ? 'ع' : '123', { act: 'num', cls: 'ctl' }));
+    last.appendChild(makeKey(kbMode === 'en' ? 'ع' : 'EN', { act: 'lang', cls: 'ctl' }));
+    last.appendChild(makeKey(T('kb_space'), { ch: ' ', cls: 'space' }));
+    last.appendChild(makeKey('↵', { act: 'enter', cls: 'ctl' }));
+    last.appendChild(makeKey('⌫', { act: 'back', cls: 'back' }));
+    last.appendChild(makeKey(T('kb_done'), { act: 'hide', cls: 'done' }));
     box.appendChild(last);
   }
 
@@ -721,15 +749,47 @@
   }
 
   function onKey(btn) {
-    if (btn.dataset.act === 'hide') {
+    const act = btn.dataset.act;
+    if (act === 'hide') {
       setKeyboard(false);
       state.prefs.keyboard = false;
       saveSoon();
       return;
     }
+    if (act === 'num') {
+      kbMode = kbMode === 'num' ? kbLetters : 'num';
+      buildKeyboard();
+      return;
+    }
+    if (act === 'lang') {
+      kbLetters = kbLetters === 'ar' ? 'en' : 'ar';
+      kbMode = kbLetters;
+      kbShift = false;
+      buildKeyboard();
+      return;
+    }
+    if (act === 'shift') {
+      kbShift = !kbShift;
+      buildKeyboard();
+      return;
+    }
     const field = lastField && document.body.contains(lastField) ? lastField : $('#body');
-    if (btn.dataset.act === 'back') backspace(field);
-    else insertAtCursor(field, btn.dataset.ch);
+    if (act === 'back') {
+      backspace(field);
+    } else if (act === 'enter') {
+      if (field.id === 'title') {
+        lastField = $('#body');
+        lastField.focus({ preventScroll: true });
+        return;
+      }
+      insertAtCursor(field, '\n');
+    } else {
+      insertAtCursor(field, btn.dataset.ch);
+      if (kbShift) {
+        kbShift = false;
+        buildKeyboard();
+      }
+    }
     field.dispatchEvent(new Event('input', { bubbles: true }));
     field.focus({ preventScroll: true });
   }

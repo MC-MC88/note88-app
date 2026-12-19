@@ -23,3 +23,7 @@ Changes under `site/`, `assets/`, `branding/` or the interface in `app/src/main/
 ## Cleanup
 
 Run **Cleanup** to delete old workflow runs and remove leftover files from older repositories.
+
+## Clearing the commit history
+
+Run **Clear Commit History** from the Actions tab to replace the whole history with a single commit. Do this before making a release, because a release tag keeps pointing at the commit it was made from. Leave **Delete all tags** off unless you want to remove the existing releases as well. GitHub does not take workflow files from update packages, so add `.github/workflows/clear-history.yml` to the repository by hand.

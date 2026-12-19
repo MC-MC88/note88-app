@@ -29,3 +29,7 @@ Open the menu, Widgets, and tap a widget name. Launchers that support it will as
 ## Language
 
 Widgets use the language chosen in the app, or the device language when set to Automatic.
+
+## Long task lists
+
+The three Tasks widgets scroll. Drag up or down inside the widget to see every task, and tap a task to tick or untick it. Unfinished tasks come first, finished ones follow. Resize the widget to show more rows at once.
